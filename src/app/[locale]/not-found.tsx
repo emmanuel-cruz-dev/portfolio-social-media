@@ -4,7 +4,6 @@ import {
   FolderOpen,
   Briefcase,
   GraduationCap,
-  Mail,
   Search,
 } from "lucide-react";
 
@@ -75,13 +74,6 @@ async function NotFound() {
             >
               <FolderOpen className="h-3.5 w-3.5" />
               {t("sections.projects")}
-            </Link>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-muted-foreground hover:text-foreground hover:bg-secondary transition-colors"
-            >
-              <Mail className="h-3.5 w-3.5" />
-              {t("sections.contact")}
             </Link>
           </nav>
         </footer>
