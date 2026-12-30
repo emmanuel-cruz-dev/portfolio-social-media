@@ -71,7 +71,6 @@ export function ProjectCard({ item }: { item: Project }) {
 
       <ContentCardFooter>
         <CardLinks
-          githubUrl={item.github_url}
           demoUrl={item.demo_url}
           githubLabel={t("card.github")}
           demoLabel={t("card.demo")}
