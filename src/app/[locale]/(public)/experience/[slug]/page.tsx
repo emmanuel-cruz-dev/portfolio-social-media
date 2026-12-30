@@ -8,7 +8,7 @@ import {
   getExperienceBySlug,
 } from "@/features/experience/services";
 import { ExperienceDetails, ExperienceNotFound } from "@/features/experience";
-import { CtaSection, type Locale } from "@/shared";
+import { type Locale } from "@/shared";
 
 type ExperiencePageProps = {
   params: Promise<{ locale: Locale; slug: string }>;
@@ -58,7 +58,6 @@ async function ExperienceContent({ params }: ExperiencePageProps) {
     return (
       <main className="section-gradient-c flex flex-col">
         <ExperienceNotFound slug={slug} />
-        <CtaSection translationKey="experience.notFound.cta" />
       </main>
     );
   }
@@ -66,7 +65,6 @@ async function ExperienceContent({ params }: ExperiencePageProps) {
   return (
     <main className="section-gradient-c">
       <ExperienceDetails experience={experience} />
-      <CtaSection translationKey="experience.details.cta" />
     </main>
   );
 }
