@@ -35,25 +35,13 @@ export function SocialLinksItem() {
           <DockIcon key={item.label}>
             <Tooltip>
               <TooltipTrigger asChild>
-                {item.type === "link" ? (
-                  <a
-                    href={item.href!}
-                    aria-label={item.label}
-                    className={iconClass}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <item.icon className="size-4" />
-                  </a>
-                ) : (
-                  <button
-                    onClick={handleCopyEmail}
-                    aria-label={item.label}
-                    className={iconClass}
-                  >
-                    <item.icon className="size-4" />
-                  </button>
-                )}
+                <button
+                  onClick={handleCopyEmail}
+                  aria-label={item.label}
+                  className={iconClass}
+                >
+                  <item.icon className="size-4" />
+                </button>
               </TooltipTrigger>
               <TooltipContent>
                 <p>{t(item.label)}</p>
