@@ -15,7 +15,7 @@ import {
   Zap,
 } from "lucide-react";
 
-import { Button, MagicCard, Separator, GithubIcon } from "@/components";
+import { Button, MagicCard, Separator } from "@/components";
 import {
   BadgeList,
   LogoAvatar,
@@ -175,21 +175,6 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
                             >
                               <ExternalLink className="h-4 w-4" />
                               {t("details.liveDemo")}
-                            </a>
-                          </Button>
-                        )}
-                        {experience.github_url && (
-                          <Button
-                            asChild
-                            className="btn-brand-cta h-10 w-full gap-2"
-                          >
-                            <a
-                              href={experience.github_url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              <GithubIcon className="h-4 w-4" />
-                              {t("details.sourceCode")}
                             </a>
                           </Button>
                         )}
