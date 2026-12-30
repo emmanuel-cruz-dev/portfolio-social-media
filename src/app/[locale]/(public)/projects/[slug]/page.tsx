@@ -8,7 +8,7 @@ import {
 } from "@/features/projects/services";
 import { routing } from "@/i18n/routing";
 import { ProjectDetails, ProjectNotFound } from "@/features/projects";
-import { CtaSection, Locale } from "@/shared";
+import { Locale } from "@/shared";
 
 type ProjectPageProps = {
   params: Promise<{ locale: Locale; slug: string }>;
@@ -64,7 +64,6 @@ async function ProjectContent({ params }: ProjectPageProps) {
     return (
       <main className="section-gradient-c flex flex-col">
         <ProjectNotFound slug={slug} />
-        <CtaSection translationKey="projects.notFound.cta" />
       </main>
     );
   }
@@ -72,7 +71,6 @@ async function ProjectContent({ params }: ProjectPageProps) {
   return (
     <main className="section-gradient-c">
       <ProjectDetails project={project} />
-      <CtaSection translationKey="projects.details.cta" />
     </main>
   );
 }
