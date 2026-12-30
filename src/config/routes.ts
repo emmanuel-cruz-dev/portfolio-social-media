@@ -7,5 +7,4 @@ export const PUBLIC_ROUTES = [
   "/projects",
   "/experience",
   "/education",
-  "/contact",
 ];
