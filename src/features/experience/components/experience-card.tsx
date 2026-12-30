@@ -70,7 +70,6 @@ export function ExperienceCard({ item }: { item: Experience }) {
 
       <ContentCardFooter>
         <CardLinks
-          githubUrl={item.github_url}
           demoUrl={item.demo_url}
           githubLabel={t("experienceCard.github")}
           demoLabel={t("experienceCard.demo")}
