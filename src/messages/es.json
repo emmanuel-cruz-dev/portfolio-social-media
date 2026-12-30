@@ -1,0 +1,415 @@
+{
+  "auth": {
+    "login": {
+      "metadata": {
+        "title": "Iniciar sesión",
+        "description": "Inicia sesión en tu cuenta"
+      },
+      "loginForm": {
+        "title": "Inicia sesión en tu cuenta",
+        "description": "Ingresa tu correo electrónico y contraseña para acceder a tu cuenta",
+        "labels": {
+          "email": "Email",
+          "password": "Contraseña",
+          "submit": "Iniciar sesión"
+        },
+        "placeholders": {
+          "email": "correo@ejemplo.com"
+        },
+        "messages": {
+          "success": "¡Inicio de sesión exitoso!",
+          "error": "Correo electrónico o contraseña inválidos."
+        },
+        "validation": {
+          "email": "Ingresá un email válido.",
+          "password": "La contraseña debe tener al menos 8 caracteres."
+        }
+      }
+    }
+  },
+  "home": {
+    "metadata": {
+      "title": "Inicio",
+      "description": "Emmanuel Cruz Full Stack Developer"
+    },
+    "hero": {
+      "title": "Hola! Soy Emmanuel",
+      "subtitle": "Desarrollador Fullstack",
+      "description": "Especializado en la creación de aplicaciones web modernas y de alto rendimiento. Creo productos digitales escalables con interfaces responsivas, arquitectura limpia y sistemas backend listos para producción.",
+      "actionLabelPrimary": "Hablemos",
+      "actionLabelSecondary": "Ver experiencia"
+    },
+    "aboutSection": {
+      "title": "Sobre mí",
+      "subtitle": "Transformando requerimientos en soluciones de software completas.",
+      "aboutCard": {
+        "heading": "Desarrollador Fullstack",
+        "bio1": "Actualmente estoy cursando el segundo año de la <strong>Tecnicatura Superior en Desarrollo de Software</strong>, mientras continúo profundizando mis conocimientos en desarrollo fullstack y arquitectura de software.",
+        "bio2": "Me especializo en construir interfaces modernas y <accent>APIs REST escalables</accent>, aplicando arquitectura limpia y buenas prácticas de desarrollo. Tengo experiencia colaborando en equipos ágiles (<strong>Scrum/Kanban</strong>) y participando en todo el ciclo de vida del software: desde el análisis de requerimientos y gestión de bases de datos relacionales, hasta el mantenimiento, revisiones de código y documentación técnica.",
+        "stackTitle": "Stack principal: ",
+        "stackItems": "React · Angular · Next.js · TypeScript · Node.js · Express · NestJS · Java · Spring Boot · PostgreSQL · MySQL · MongoDB",
+        "locationLabel": "Ubicación",
+        "locationValue": "Buenos Aires, Argentina · Remoto o híbrido",
+        "languagesLabel": "Idiomas",
+        "languagesValue": "Español (nativo) · Inglés (B1)",
+        "downloadCv": "Descargar CV"
+      }
+    },
+    "featuredEducation": {
+      "title": "Formación destacada",
+      "subtitle": "Una selección de mis certificaciones, bootcamps y cursos más relevantes en el desarrollo de software.",
+      "actionLabel": "Ver toda mi formación"
+    },
+    "featuredExperience": {
+      "title": "Experiencia en proyectos",
+      "subtitle": "Participación en equipos multidisciplinarios bajo metodologías ágiles, con foco en calidad de código y buenas prácticas.",
+      "actionLabel": "Ver toda mi experiencia"
+    },
+    "featuredProjects": {
+      "title": "Proyectos personales",
+      "subtitle": "Proyectos que he desarrollado para aprender, experimentar y crear soluciones.",
+      "actionLabel": "Ver todos los proyectos"
+    },
+    "skillsSection": {
+      "title": "Stack Tecnológico",
+      "subtitle": "Tecnologías y herramientas que utilizo para llevar proyectos al siguiente nivel.",
+      "categories": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "database": "Base de datos",
+        "mobile": "Desarrollo móvil",
+        "tools": "Herramientas",
+        "management": "Gestión"
+      }
+    }
+  },
+  "projects": {
+    "metadata": {
+      "title": "Proyectos",
+      "description": "Mis proyectos"
+    },
+    "pageHeader": {
+      "eyebrow": "Ideas en acción",
+      "title": "Construyendo",
+      "titleAccent": "soluciones digitales",
+      "description": "Proyectos donde exploro tecnologías, resuelvo desafíos y construyo aplicaciones web integrando interfaces, lógica de negocio y bases de datos."
+    },
+    "card": {
+      "github": "Ver código fuente",
+      "demo": "Ver demo online",
+      "viewDetails": "Ver detalles"
+    },
+    "sidebar": {
+      "title": "Filtros",
+      "searchPlaceholder": "Buscar por nombre o descripción",
+      "typeLabel": "Tipo de proyecto",
+      "areaLabel": "Área de desarrollo",
+      "featuredLabel": "Solo destacados",
+      "allTypes": "Todos los tipos",
+      "allAreas": "Todas las áreas",
+      "clearFilters": "Limpiar filtros",
+      "filterButton": "Filtros"
+    },
+    "empty": "No se encontraron resultados con los filtros aplicados.",
+    "details": {
+      "goToProjects": "Ir a proyectos",
+      "featured": "Destacado",
+      "screenshots": "Capturas de pantalla",
+      "about": "Descripción",
+      "highlights": "Características",
+      "challenges": "Desafíos",
+      "technologies": "Tecnologías",
+      "links": "Enlaces",
+      "sourceCode": "Código fuente",
+      "liveDemo": "Ver demo",
+      "period": "Período",
+      "present": "Actualidad",
+      "cta": {
+        "title": "De una buena idea a una solución real",
+        "description": "Diseño y desarrollo aplicaciones web que combinan buenas experiencias de usuario con soluciones técnicas sólidas y escalables.",
+        "button": "Hablemos de tu idea"
+      }
+    },
+    "notFound": {
+      "title": "Proyecto no encontrado",
+      "description": "El proyecto \"{slug}\" no existe o ha sido movido.",
+      "action": "Explorar otros proyectos",
+      "cta": {
+        "title": "¿Buscas algo en específico?",
+        "description": "Si tenías interés en algún desarrollo en particular, hablemos y te cuento más al respecto.",
+        "button": "Hablemos"
+      }
+    },
+    "error": {
+      "title": "Algo salió mal",
+      "description": "Ocurrió un error al obtener los proyectos.",
+      "retry": "Intentar nuevamente"
+    }
+  },
+  "education": {
+    "metadata": {
+      "title": "Formación",
+      "description": "Mis cursos de formación"
+    },
+    "pageHeader": {
+      "eyebrow": "Mi recorrido académico",
+      "title": "Aprendizaje",
+      "titleAccent": "continuo",
+      "description": "Cada curso, certificación y etapa de estudio ha fortalecido mis habilidades para desarrollar aplicaciones modernas, escalables y orientadas a buenas prácticas."
+    },
+    "educationCard": {
+      "present": "Actualidad",
+      "keyTechnologies": "Tecnologías clave",
+      "viewCertificate": "Ver certificado",
+      "educationAreas": "Áreas de educación",
+      "certificateAlt": "Certificado de {title}"
+    },
+    "sidebar": {
+      "title": "Filtros",
+      "searchPlaceholder": "Buscar por nombre o descripción",
+      "typeLabel": "Tipo de formación",
+      "areaLabel": "Área de especialización",
+      "featuredLabel": "Solo destacados",
+      "allTypes": "Todos los tipos",
+      "allAreas": "Todas las áreas",
+      "clearFilters": "Limpiar filtros",
+      "filterButton": "Filtros"
+    },
+    "empty": "No se encontraron resultados con los filtros aplicados.",
+    "error": {
+      "title": "Algo salió mal",
+      "description": "Ocurrió un error al obtener la formación académica.",
+      "retry": "Intentar nuevamente"
+    }
+  },
+  "experience": {
+    "metadata": {
+      "title": "Experiencia",
+      "description": "Mis trabajos realizados"
+    },
+    "pageHeader": {
+      "eyebrow": "Colaboración y desarrollo",
+      "title": "Experiencia",
+      "titleAccent": "en proyectos",
+      "description": "Experiencias, colaboraciones y desafíos que impulsaron mi crecimiento profesional y fortalecieron mis habilidades técnicas y de trabajo en equipo."
+    },
+    "experienceCard": {
+      "present": "Actualidad",
+      "technologies": "Tecnologías",
+      "viewCompany": "Ver empresa",
+      "github": "Ver código fuente",
+      "demo": "Ver demo online",
+      "viewDetails": "Ver detalles"
+    },
+    "sidebar": {
+      "title": "Filtros",
+      "searchPlaceholder": "Buscar por nombre o descripción",
+      "typeLabel": "Tipo de experiencia",
+      "areaLabel": "Área de desarrollo",
+      "featuredLabel": "Solo destacados",
+      "allTypes": "Todos los tipos",
+      "allAreas": "Todas las áreas",
+      "clearFilters": "Limpiar filtros",
+      "filterButton": "Filtros"
+    },
+    "empty": "No se encontraron resultados con los filtros aplicados.",
+    "details": {
+      "about": "Descripción",
+      "responsibilities": "Responsabilidades",
+      "highlights": "Características",
+      "challenges": "Desafíos",
+      "technologies": "Tecnologías",
+      "links": "Enlaces",
+      "sourceCode": "Código fuente",
+      "liveDemo": "Ver demo online",
+      "viewCompany": "Ver sitio de la empresa",
+      "period": "Período",
+      "present": "Actualidad",
+      "teamSize": "Equipo",
+      "teamMembers": "{count, plural, one {# persona} other {# personas}}",
+      "cta": {
+        "title": "¿Buscas un desarrollador para tu equipo?",
+        "description": "Cuento con experiencia colaborando bajo metodologías ágiles, integración de código en equipo y entrega de proyectos reales.",
+        "button": "Ponete en contacto"
+      }
+    },
+    "notFound": {
+      "title": "Experiencia no encontrada",
+      "description": "La experiencia \"{slug}\" no existe o ya no está disponible.",
+      "action": "Explorar otras experiencias",
+      "cta": {
+        "title": "¿Buscabas algo en especial?",
+        "description": "Si querés saber más sobre mi trayectoria, mis habilidades o los proyectos en los que participé, no dudes en ponerte en contacto conmigo.",
+        "button": "Contactame"
+      }
+    },
+    "error": {
+      "title": "Algo salió mal",
+      "description": "Ocurrió un error al obtener las experiencias.",
+      "retry": "Intentar nuevamente"
+    }
+  },
+  "contact": {
+    "metadata": {
+      "title": "Contacto",
+      "description": "Ponete en contacto conmigo"
+    },
+    "sectionHeader": {
+      "eyebrow": "Conectemos",
+      "title": "Hablemos de",
+      "titleAccent": "tu próximo proyecto",
+      "description": "Si tenés una idea, una propuesta o simplemente querés conversar, escribime. Mandame un mensaje y pongámonos en contacto."
+    },
+    "contactInformation": {
+      "title": "Ponete en contacto",
+      "subtitle": "¿Tenés una idea, necesitás mejorar una aplicación existente o desarrollar nuevas funcionalidades? Puedo ayudarte a crear soluciones web modernas, escalables y enfocadas en la experiencia del usuario.",
+      "infoItems": {
+        "emailLabel": "Email",
+        "emailValue": "Podés escribirme directamente desde el formulario",
+        "timeLabel": "Tiempo de Respuesta",
+        "timeValue": "Generalmente respondo en menos de 24 horas",
+        "locationLabel": "Ubicación",
+        "locationValue": "Buenos Aires, Argentina. Disponible para trabajo remoto"
+      }
+    },
+    "contactForm": {
+      "labels": {
+        "name": "Nombre",
+        "subject": "Asunto",
+        "email": "Email",
+        "message": "Mensaje",
+        "submit": "Enviar Mensaje",
+        "sending": "Enviando..."
+      },
+      "placeholders": {
+        "name": "Tu nombre",
+        "subject": "Motivo del contacto",
+        "email": "tu@email.com",
+        "message": "¿En qué puedo ayudarte?"
+      },
+      "messages": {
+        "success": "¡Mensaje enviado con éxito!",
+        "error": "Error al enviar. Inténtalo de nuevo.",
+        "rateLimit": "Límite diario alcanzado ({max} mensajes)."
+      },
+      "validation": {
+        "name": "El nombre debe tener al menos 2 caracteres.",
+        "subject": "El asunto debe tener al menos 4 caracteres.",
+        "email": "Ingresá un email válido.",
+        "message": "El mensaje debe tener al menos 10 caracteres."
+      }
+    }
+  },
+  "shared": {
+    "enums": {
+      "types": {
+        "PERSONAL": "Personal",
+        "FREELANCE": "Freelance",
+        "ACADEMIC": "Académico",
+        "COLLABORATIVE": "Colaborativo",
+        "OPEN_SOURCE": "Open Source",
+        "EMPLOYMENT": "Empleo",
+        "COURSE": "Curso",
+        "BOOTCAMP": "Bootcamp",
+        "CERTIFICATE": "Certificación",
+        "DEGREE": "Carrera"
+      },
+      "status": {
+        "COMPLETED": "Completado",
+        "IN_PROGRESS": "En Progreso",
+        "PLANNED": "Planeado",
+        "ARCHIVED": "Archivado"
+      },
+      "areas": {
+        "FULL_STACK": "Full Stack",
+        "FRONTEND": "Frontend",
+        "BACKEND": "Backend",
+        "MOBILE": "Móvil",
+        "DEVOPS": "DevOps",
+        "DATA": "Datos",
+        "DATABASE": "Base de datos",
+        "SECURITY": "Seguridad",
+        "QA": "QA",
+        "UX_UI": "UX/UI",
+        "SOFTWARE_ENGINEERING": "Ingeniería de software",
+        "FUNCTIONAL_ANALYST": "Análisis funcional"
+      }
+    },
+    "nav": {
+      "home": "Inicio",
+      "projects": "Proyectos",
+      "experience": "Experiencia",
+      "education": "Formación",
+      "contact": "Contacto"
+    },
+    "footer": {
+      "home": "Inicio",
+      "projects": "Proyectos",
+      "experience": "Experiencia",
+      "education": "Formación",
+      "contact": "Contacto",
+      "description": "Desarrollador Fullstack enfocado en crear soluciones digitales completas, combinando tecnologías frontend y backend con buenas prácticas de desarrollo.",
+      "title1": "Navegación",
+      "spinningText": "colaboración • creación • impacto •",
+      "copyright": "© 2026 Emmanuel Cruz · Buenos Aires, Argentina"
+    },
+    "socialLinksItem": {
+      "copyEmail": "Copiar email",
+      "downloadCurriculum": "Descargar currículum",
+      "linkedIn": "LinkedIn",
+      "gitHub": "GitHub",
+      "sendEmail": "Enviar email",
+      "toastCopyEmail": "Email copiado al portapapeles"
+    },
+    "statsSection": {
+      "experience": "Años de experiencia",
+      "certifications": "Certificaciones",
+      "projects": "Proyectos completados",
+      "commits": "Commits en GitHub"
+    },
+    "buttons": {
+      "send": "Enviar Mensaje",
+      "cancel": "Cancelar"
+    },
+    "cta": {
+      "badge": "Trabajemos juntos",
+      "title": "¿Tenés un proyecto en mente?",
+      "description": "Estoy disponible para oportunidades freelance, roles a tiempo completo o colaboraciones en proyectos desafiantes.",
+      "button": "Mandame un mensaje"
+    },
+    "components": {
+      "pagination": {
+        "previous": "Anterior",
+        "next": "Siguiente",
+        "more": "Más páginas"
+      },
+      "statusBadge": {
+        "available": "Disponible"
+      },
+      "backButton": {
+        "label": "Volver atrás"
+      }
+    },
+    "forms": {
+      "errors": {
+        "required": "Este campo es requerido",
+        "invalidEmail": "Por favor ingrese una dirección de correo electrónico válida"
+      }
+    }
+  },
+  "app": {
+    "notFound": {
+      "title": "Página no encontrada",
+      "description": "Lo sentimos, la página que estás buscando no existe o ha sido movida.",
+      "action": "Ir al inicio",
+      "sections": {
+        "title": "Puedes navegar a estas secciones:",
+        "home": "Inicio",
+        "education": "Formación",
+        "experience": "Experiencia",
+        "projects": "Proyectos",
+        "contact": "Contacto"
+      }
+    }
+  }
+}

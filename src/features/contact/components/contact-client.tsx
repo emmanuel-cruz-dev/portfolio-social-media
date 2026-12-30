@@ -1,0 +1,48 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import { motion } from "motion/react";
+
+import { ContactInformation } from "./contact-information";
+import { ContactForm } from "./contact-form";
+import { PageHeader, fadeInUp } from "@/shared";
+
+export function ContactClient() {
+  const t = useTranslations("contact.sectionHeader");
+
+  return (
+    <section className="section-gradient-a pt-10">
+      <PageHeader
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        titleAccent={t("titleAccent")}
+        description={t("description")}
+      />
+
+      <div className="section-gradient-b px-4 xl:px-0 pb-10">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-5 items-start">
+          <motion.div
+            className="lg:sticky lg:top-24"
+            variants={fadeInUp}
+            custom={0}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-180px" }}
+          >
+            <ContactInformation />
+          </motion.div>
+
+          <motion.div
+            variants={fadeInUp}
+            custom={0.15}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-180px" }}
+          >
+            <ContactForm />
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}
