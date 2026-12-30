@@ -1,21 +1,15 @@
 import { MailIcon } from "lucide-react";
 import {
-  FaGithub,
+  FaFacebook,
+  FaInstagram,
   FaLinkedin,
   FaPaperPlane,
-  FaRegFileAlt,
 } from "react-icons/fa";
 
 export const EMAIL = "emmanuelgerr@gmail.com";
 
 export const CONTACT_DATA = {
   actions: [
-    {
-      href: "/CV - Emmanuel Cruz (Full Stack).pdf",
-      icon: FaRegFileAlt,
-      label: "downloadCurriculum",
-      type: "link" as const,
-    },
     {
       href: null,
       icon: MailIcon,
@@ -24,10 +18,15 @@ export const CONTACT_DATA = {
     },
   ],
   social: {
-    GitHub: {
-      name: "gitHub",
-      url: "https://github.com/emmanuel-cruz-dev",
-      icon: FaGithub,
+    Facebook: {
+      name: "facebook",
+      url: "https://www.facebook.com/profile.php?id=100010054865787",
+      icon: FaFacebook,
+    },
+    Instagram: {
+      name: "instagram",
+      url: "https://www.instagram.com/emmanuel_gerz/",
+      icon: FaInstagram,
     },
     LinkedIn: {
       name: "linkedIn",
