@@ -3,7 +3,6 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { motion } from "motion/react";
-import { FaRegFileAlt } from "react-icons/fa";
 
 import {
   fadeIn,
@@ -12,7 +11,7 @@ import {
   AvailableStatusBadge,
   SectionHeader,
 } from "@/shared";
-import { Button, MagicCard } from "@/components";
+import { MagicCard } from "@/components";
 
 export function AboutSection() {
   const t = useTranslations("home.aboutSection");
@@ -52,21 +51,6 @@ export function AboutSection() {
                   <AvailableStatusBadge />
                 </div>
               </div>
-
-              <Button
-                asChild
-                className="btn-brand-cta hidden lg:flex h-12 max-w-64"
-              >
-                <a
-                  href="/CV - Emmanuel Cruz (Full Stack).pdf"
-                  aria-label={t("aboutCard.downloadCv")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {t("aboutCard.downloadCv")}
-                  <FaRegFileAlt className="w-5 h-5" />
-                </a>
-              </Button>
             </motion.div>
 
             <motion.div
@@ -133,22 +117,6 @@ export function AboutSection() {
                     </dd>
                   </div>
                 </dl>
-                <div className="flex justify-center">
-                  <Button
-                    asChild
-                    className="btn-brand-cta lg:hidden h-12 px-12! xl:px-16! w-full xs:w-fit"
-                  >
-                    <a
-                      href="/CV - Emmanuel Cruz (Full Stack).pdf"
-                      aria-label={t("aboutCard.downloadCv")}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {t("aboutCard.downloadCv")}
-                      <FaRegFileAlt className="w-5 h-5" />
-                    </a>
-                  </Button>
-                </div>
               </footer>
             </motion.div>
           </motion.div>
