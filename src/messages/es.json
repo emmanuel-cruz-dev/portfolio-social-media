@@ -1,32 +1,4 @@
 {
-  "auth": {
-    "login": {
-      "metadata": {
-        "title": "Iniciar sesión",
-        "description": "Inicia sesión en tu cuenta"
-      },
-      "loginForm": {
-        "title": "Inicia sesión en tu cuenta",
-        "description": "Ingresa tu correo electrónico y contraseña para acceder a tu cuenta",
-        "labels": {
-          "email": "Email",
-          "password": "Contraseña",
-          "submit": "Iniciar sesión"
-        },
-        "placeholders": {
-          "email": "correo@ejemplo.com"
-        },
-        "messages": {
-          "success": "¡Inicio de sesión exitoso!",
-          "error": "Correo electrónico o contraseña inválidos."
-        },
-        "validation": {
-          "email": "Ingresá un email válido.",
-          "password": "La contraseña debe tener al menos 8 caracteres."
-        }
-      }
-    }
-  },
   "home": {
     "metadata": {
       "title": "Inicio",
@@ -36,8 +8,8 @@
       "title": "Hola! Soy Emmanuel",
       "subtitle": "Desarrollador Fullstack",
       "description": "Especializado en la creación de aplicaciones web modernas y de alto rendimiento. Creo productos digitales escalables con interfaces responsivas, arquitectura limpia y sistemas backend listos para producción.",
-      "actionLabelPrimary": "Hablemos",
-      "actionLabelSecondary": "Ver experiencia"
+      "actionLabelPrimary": "Ver experiencia",
+      "actionLabelSecondary": "Ver proyectos"
     },
     "aboutSection": {
       "title": "Sobre mí",
@@ -51,8 +23,7 @@
         "locationLabel": "Ubicación",
         "locationValue": "Buenos Aires, Argentina · Remoto o híbrido",
         "languagesLabel": "Idiomas",
-        "languagesValue": "Español (nativo) · Inglés (B1)",
-        "downloadCv": "Descargar CV"
+        "languagesValue": "Español (nativo) · Inglés (B1)"
       }
     },
     "featuredEducation": {
@@ -123,22 +94,12 @@
       "sourceCode": "Código fuente",
       "liveDemo": "Ver demo",
       "period": "Período",
-      "present": "Actualidad",
-      "cta": {
-        "title": "De una buena idea a una solución real",
-        "description": "Diseño y desarrollo aplicaciones web que combinan buenas experiencias de usuario con soluciones técnicas sólidas y escalables.",
-        "button": "Hablemos de tu idea"
-      }
+      "present": "Actualidad"
     },
     "notFound": {
       "title": "Proyecto no encontrado",
       "description": "El proyecto \"{slug}\" no existe o ha sido movido.",
-      "action": "Explorar otros proyectos",
-      "cta": {
-        "title": "¿Buscas algo en específico?",
-        "description": "Si tenías interés en algún desarrollo en particular, hablemos y te cuento más al respecto.",
-        "button": "Hablemos"
-      }
+      "action": "Explorar otros proyectos"
     },
     "error": {
       "title": "Algo salió mal",
@@ -226,78 +187,17 @@
       "period": "Período",
       "present": "Actualidad",
       "teamSize": "Equipo",
-      "teamMembers": "{count, plural, one {# persona} other {# personas}}",
-      "cta": {
-        "title": "¿Buscas un desarrollador para tu equipo?",
-        "description": "Cuento con experiencia colaborando bajo metodologías ágiles, integración de código en equipo y entrega de proyectos reales.",
-        "button": "Ponete en contacto"
-      }
+      "teamMembers": "{count, plural, one {# persona} other {# personas}}"
     },
     "notFound": {
       "title": "Experiencia no encontrada",
       "description": "La experiencia \"{slug}\" no existe o ya no está disponible.",
-      "action": "Explorar otras experiencias",
-      "cta": {
-        "title": "¿Buscabas algo en especial?",
-        "description": "Si querés saber más sobre mi trayectoria, mis habilidades o los proyectos en los que participé, no dudes en ponerte en contacto conmigo.",
-        "button": "Contactame"
-      }
+      "action": "Explorar otras experiencias"
     },
     "error": {
       "title": "Algo salió mal",
       "description": "Ocurrió un error al obtener las experiencias.",
       "retry": "Intentar nuevamente"
-    }
-  },
-  "contact": {
-    "metadata": {
-      "title": "Contacto",
-      "description": "Ponete en contacto conmigo"
-    },
-    "sectionHeader": {
-      "eyebrow": "Conectemos",
-      "title": "Hablemos de",
-      "titleAccent": "tu próximo proyecto",
-      "description": "Si tenés una idea, una propuesta o simplemente querés conversar, escribime. Mandame un mensaje y pongámonos en contacto."
-    },
-    "contactInformation": {
-      "title": "Ponete en contacto",
-      "subtitle": "¿Tenés una idea, necesitás mejorar una aplicación existente o desarrollar nuevas funcionalidades? Puedo ayudarte a crear soluciones web modernas, escalables y enfocadas en la experiencia del usuario.",
-      "infoItems": {
-        "emailLabel": "Email",
-        "emailValue": "Podés escribirme directamente desde el formulario",
-        "timeLabel": "Tiempo de Respuesta",
-        "timeValue": "Generalmente respondo en menos de 24 horas",
-        "locationLabel": "Ubicación",
-        "locationValue": "Buenos Aires, Argentina. Disponible para trabajo remoto"
-      }
-    },
-    "contactForm": {
-      "labels": {
-        "name": "Nombre",
-        "subject": "Asunto",
-        "email": "Email",
-        "message": "Mensaje",
-        "submit": "Enviar Mensaje",
-        "sending": "Enviando..."
-      },
-      "placeholders": {
-        "name": "Tu nombre",
-        "subject": "Motivo del contacto",
-        "email": "tu@email.com",
-        "message": "¿En qué puedo ayudarte?"
-      },
-      "messages": {
-        "success": "¡Mensaje enviado con éxito!",
-        "error": "Error al enviar. Inténtalo de nuevo.",
-        "rateLimit": "Límite diario alcanzado ({max} mensajes)."
-      },
-      "validation": {
-        "name": "El nombre debe tener al menos 2 caracteres.",
-        "subject": "El asunto debe tener al menos 4 caracteres.",
-        "email": "Ingresá un email válido.",
-        "message": "El mensaje debe tener al menos 10 caracteres."
-      }
     }
   },
   "shared": {
@@ -339,15 +239,13 @@
       "home": "Inicio",
       "projects": "Proyectos",
       "experience": "Experiencia",
-      "education": "Formación",
-      "contact": "Contacto"
+      "education": "Formación"
     },
     "footer": {
       "home": "Inicio",
       "projects": "Proyectos",
       "experience": "Experiencia",
       "education": "Formación",
-      "contact": "Contacto",
       "description": "Desarrollador Fullstack enfocado en crear soluciones digitales completas, combinando tecnologías frontend y backend con buenas prácticas de desarrollo.",
       "title1": "Navegación",
       "spinningText": "colaboración • creación • impacto •",
@@ -355,9 +253,9 @@
     },
     "socialLinksItem": {
       "copyEmail": "Copiar email",
-      "downloadCurriculum": "Descargar currículum",
+      "facebook": "Faceboook",
       "linkedIn": "LinkedIn",
-      "gitHub": "GitHub",
+      "instagram": "Instagram",
       "sendEmail": "Enviar email",
       "toastCopyEmail": "Email copiado al portapapeles"
     },
@@ -370,12 +268,6 @@
     "buttons": {
       "send": "Enviar Mensaje",
       "cancel": "Cancelar"
-    },
-    "cta": {
-      "badge": "Trabajemos juntos",
-      "title": "¿Tenés un proyecto en mente?",
-      "description": "Estoy disponible para oportunidades freelance, roles a tiempo completo o colaboraciones en proyectos desafiantes.",
-      "button": "Mandame un mensaje"
     },
     "components": {
       "pagination": {
@@ -407,8 +299,7 @@
         "home": "Inicio",
         "education": "Formación",
         "experience": "Experiencia",
-        "projects": "Proyectos",
-        "contact": "Contacto"
+        "projects": "Proyectos"
       }
     }
   }

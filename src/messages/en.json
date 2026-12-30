@@ -1,32 +1,4 @@
 {
-  "auth": {
-    "login": {
-      "metadata": {
-        "title": "Login",
-        "description": "Login to your account"
-      },
-      "loginForm": {
-        "title": "Login to your account",
-        "description": "Enter your email and password to access your account",
-        "labels": {
-          "email": "Email",
-          "password": "Password",
-          "submit": "Login"
-        },
-        "placeholders": {
-          "email": "mail@example.com"
-        },
-        "messages": {
-          "success": "Login successful!",
-          "error": "Invalid email or password."
-        },
-        "validation": {
-          "email": "Enter a valid email.",
-          "password": "Password must be at least 8 characters."
-        }
-      }
-    }
-  },
   "home": {
     "metadata": {
       "title": "Home",
@@ -36,8 +8,8 @@
       "title": "Hello! I'm Emmanuel",
       "subtitle": "Fullstack Developer",
       "description": "Specialized in creating modern and high-performance web applications. I create scalable digital products with responsive interfaces, clean architecture, and ready-to-go backend systems for production.",
-      "actionLabelPrimary": "Contact me",
-      "actionLabelSecondary": "View experience"
+      "actionLabelPrimary": "View experience",
+      "actionLabelSecondary": "View projects"
     },
     "aboutSection": {
       "title": "About me",
@@ -51,8 +23,7 @@
         "locationLabel": "Location",
         "locationValue": "Buenos Aires, Argentina · Remote or hybrid",
         "languagesLabel": "Languages",
-        "languagesValue": "Spanish (native) · English (B1)",
-        "downloadCv": "Download CV"
+        "languagesValue": "Spanish (native) · English (B1)"
       }
     },
     "featuredEducation": {
@@ -122,22 +93,12 @@
       "sourceCode": "Source code",
       "liveDemo": "View live demo",
       "period": "Period",
-      "present": "Present",
-      "cta": {
-        "title": "From a good idea to a real solution",
-        "description": "I design and develop web applications that combine great user experiences with robust, scalable technical solutions.",
-        "button": "Let's talk about your idea"
-      }
+      "present": "Present"
     },
     "notFound": {
       "title": "Project not found",
       "description": "Project \"{slug}\" does not exist or has been moved.",
-      "action": "Explore other projects",
-      "cta": {
-        "title": "Looking for something specific?",
-        "description": "If you have a particular type of development in mind, let's talk and I'll tell you more about it.",
-        "button": "Let's talk"
-      }
+      "action": "Explore other projects"
     },
     "empty": "No results found with the applied filters.",
     "error": {
@@ -226,78 +187,17 @@
       "period": "Period",
       "present": "Present",
       "teamSize": "Team",
-      "teamMembers": "{count, plural, one {# member} other {# members}}",
-      "cta": {
-        "title": "Looking for a developer for your team?",
-        "description": "I have experience collaborating using agile methodologies, integrating code within a team, and delivering real-world projects.",
-        "button": "Get in touch"
-      }
+      "teamMembers": "{count, plural, one {# member} other {# members}}"
     },
     "notFound": {
       "title": "Experience not found",
       "description": "The experience \"{slug}\" does not exist or is no longer available.",
-      "action": "Explore other experiences",
-      "cta": {
-        "title": "Were you looking for something in particular?",
-        "description": "If you'd like to know more about my background, my skills, or the projects I've been involved in, please don't hesitate to get in touch with me.",
-        "button": "Contact me"
-      }
+      "action": "Explore other experiences"
     },
     "error": {
       "title": "Something went wrong",
       "description": "An error occurred while retrieving the experiences.",
       "retry": "Try again"
-    }
-  },
-  "contact": {
-    "metadata": {
-      "title": "Contact",
-      "description": "Get in touch with me"
-    },
-    "sectionHeader": {
-      "eyebrow": "Connect",
-      "title": "Les't talk about",
-      "titleAccent": "your next project",
-      "description": "If you have an idea, a proposal, or simply want to chat, write to me. Send me a message and let’s get in touch."
-    },
-    "contactInformation": {
-      "title": "Get in touch",
-      "subtitle": "Do you have an idea, need to improve an existing application, or develop new features? I can help you create modern, scalable web solutions focused on user experience.",
-      "infoItems": {
-        "emailLabel": "Email",
-        "emailValue": "You can reach me directly from the form",
-        "timeLabel": "Response time",
-        "timeValue": "Generally respond in less than 24 hours",
-        "locationLabel": "Location",
-        "locationValue": "Buenos Aires, Argentina. Available for remote work"
-      }
-    },
-    "contactForm": {
-      "labels": {
-        "name": "Name",
-        "subject": "Subject",
-        "email": "Email",
-        "message": "Message",
-        "submit": "Send Message",
-        "sending": "Sending..."
-      },
-      "placeholders": {
-        "name": "Your name",
-        "subject": "Contact reason",
-        "email": "your@email.com",
-        "message": "What can I help you with?"
-      },
-      "messages": {
-        "success": "Message sent successfully!",
-        "error": "Error sending. Try again.",
-        "rateLimit": "Daily limit reached ({max} messages)."
-      },
-      "validation": {
-        "name": "Name must be at least 2 characters.",
-        "subject": "Subject must be at least 4 characters.",
-        "email": "Enter a valid email.",
-        "message": "Message must be at least 10 characters."
-      }
     }
   },
   "shared": {
@@ -339,15 +239,13 @@
       "home": "Home",
       "projects": "Projects",
       "experience": "Experience",
-      "education": "Education",
-      "contact": "Contact"
+      "education": "Education"
     },
     "footer": {
       "home": "Home",
       "projects": "Projects",
       "experience": "Experience",
       "education": "Education",
-      "contact": "Contact",
       "description": "Full Stack developer focused on creating comprehensive digital solutions, combining front-end and back-end technologies with development best practices.",
       "title1": "Navigation",
       "spinningText": "collaboration • creation • impact •",
@@ -355,9 +253,9 @@
     },
     "socialLinksItem": {
       "copyEmail": "Copy email",
-      "downloadCurriculum": "Download curriculum",
+      "facebook": "Faceboook",
       "linkedIn": "LinkedIn",
-      "gitHub": "GitHub",
+      "instagram": "Instagram",
       "sendEmail": "Send email",
       "toastCopyEmail": "Email copied to clipboard"
     },
@@ -370,12 +268,6 @@
     "buttons": {
       "send": "Send Message",
       "cancel": "Cancel"
-    },
-    "cta": {
-      "badge": "Let's work together",
-      "title": "Have a project in mind?",
-      "description": "I'm available for freelance, full-time roles, or collaborative projects.",
-      "button": "Send me a message"
     },
     "components": {
       "pagination": {
@@ -407,8 +299,7 @@
         "home": "Home",
         "education": "Education",
         "experience": "Experience",
-        "projects": "Projects",
-        "contact": "Contact"
+        "projects": "Projects"
       }
     }
   }
