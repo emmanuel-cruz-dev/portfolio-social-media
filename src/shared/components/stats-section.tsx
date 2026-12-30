@@ -26,7 +26,7 @@ export function StatsSection({ className }: { className?: string }) {
       value: now ? getExperienceYears(now) : 0,
       label: t("experience"),
     },
-    { prefix: "+", value: 60, label: t("certifications") },
+    { prefix: "+", value: 15, label: t("certifications") },
     { prefix: "+", value: 15, label: t("projects") },
     {
       prefix: "+",
