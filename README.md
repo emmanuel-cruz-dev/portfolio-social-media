@@ -10,7 +10,7 @@ Portfolio personal desarrollado como aplicación full stack con **Next.js 16 (Ap
 
 ## Captura del proyecto
 
-![Vista previa del portfolio de Emmanuel Cruz](https://emmanuel-cruz-dev.vercel.app/images/preview.webp)
+![Vista previa del portfolio de Emmanuel Cruz](https://emmanuel-cruz.vercel.app/images/preview.webp)
 
 ---
 
