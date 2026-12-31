@@ -4,7 +4,7 @@ Portfolio personal desarrollado como aplicación full stack con **Next.js 16 (Ap
 
 ## 🌐 Deploy en producción
 
-**Demo:** https://emmanuel-cruz-dev.vercel.app/
+**Demo:** https://emmanuel-cruz.vercel.app/
 
 ---
 
@@ -25,7 +25,6 @@ Toda la experiencia pública del portfolio se encuentra implementada y en produc
   - Sección de estadísticas y sección **Sobre mí**.
   - Secciones destacadas de **Educación**, **Experiencia** y **Proyectos**.
   - Sección de **Skills / Tecnologías** categorizadas.
-  - Sección de llamado a la acción (CTA).
 - **Proyectos:**
   - Listado paginado con búsqueda y filtros por tipo, área y destacados.
   - Páginas de detalle con descripción, desafíos, highlights, tecnologías y enlaces.
@@ -34,24 +33,9 @@ Toda la experiencia pública del portfolio se encuentra implementada y en produc
   - Páginas de detalle con información del rol, empresa, tecnologías y enlaces relacionados.
 - **Educación:**
   - Listado paginado con búsqueda y filtros por tipo, área y destacados.
-- **Contacto:**
-  - Formulario con validación, envío de mensajes, límite diario de envíos y notificaciones.
-  - Acceso directo a descarga de CV, copia de email al portapapeles y enlaces a GitHub y LinkedIn.
 - **Internacionalización y UI:**
   - Selector de idioma y traducción tanto de la interfaz como de campos JSON localizados en la base de datos.
   - Selector de tema claro/oscuro, barra de progreso de scroll, botón de volver arriba y animaciones.
-
-### 🚧 En progreso (Autenticación y Dashboard Admin)
-
-La estructura de rutas y la protección de sesión ya están configuradas, pero las vistas y flujos de administración se encuentran en desarrollo:
-
-- **Autenticación:** Interfaz base de login creada; lógica de autenticación y recuperación de contraseña pendiente.
-- **Dashboard**
-  - Layout protegido.
-  - Rutas creadas como placeholders para el futuro CRUD de:
-    - `projects`
-    - `experience`
-    - `education`
 
 ---
 
@@ -64,7 +48,6 @@ La estructura de rutas y la protección de sesión ya están configuradas, pero 
 - **Estado:** Zustand
 - **Internacionalización:** `next-intl`
 - **Backend y Base de Datos:** Supabase (PostgreSQL)
-- **Email:** EmailJS
 - **Deploy:** Vercel
 
 ---
@@ -76,8 +59,7 @@ src/
 ├── app/
 │   ├── globals.css
 │   └── [locale]/
-│       ├── (public)/          # Rutas públicas: home, projects, experience, education, contact, auth
-│       ├── dashboard/         # Rutas protegidas del futuro panel admin (en construcción)
+│       ├── (public)/          # Rutas públicas: home, projects, experience, education
 │       ├── [...rest]/         # Catch-all para rutas no encontradas
 │       ├── layout.tsx         # Layout raíz por locale (fuentes, NextIntlClientProvider, ThemeProvider)
 │       └── not-found.tsx
@@ -87,8 +69,6 @@ src/
 ├── config/
 │   └── routes.ts              # Definición de rutas públicas, de auth y protegidas
 ├── features/                  # Arquitectura orientada a funcionalidades
-│   ├── auth/
-│   ├── contact/
 │   ├── education/
 │   ├── experience/
 │   ├── home/
@@ -126,11 +106,6 @@ pnpm install
 Crea un archivo `.env.local` en la raíz del proyecto tomando como base [`.env.example`](./.env.example):
 
 ```env
-### EmailJS
-NEXT_PUBLIC_SERVICE_ID=your_service_id
-NEXT_PUBLIC_TEMPLATE_ID=your_template_id
-NEXT_PUBLIC_PUBLIC_KEY=your_public_key
-
 ### Supabase
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
 NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
@@ -153,10 +128,3 @@ pnpm lint
 ```
 
 La aplicación quedará disponible en `http://localhost:3000` (redirigiendo al locale por defecto `/es` o según configuración de `next-intl`).
-
----
-
-## 🗺️ Próximos pasos
-
-- [ ] Completar flujo de autenticación.
-- [ ] Implementar el Dashboard de administración con tablas y formularios CRUD.
