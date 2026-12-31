@@ -70,11 +70,7 @@ export function ProjectCard({ item }: { item: Project }) {
       </CardContent>
 
       <ContentCardFooter>
-        <CardLinks
-          demoUrl={item.demo_url}
-          githubLabel={t("card.github")}
-          demoLabel={t("card.demo")}
-        />
+        <CardLinks demoLabel={t("card.demo")} />
         <span className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground transition-colors group-hover:text-foreground">
           {t("card.viewDetails")}
           <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />

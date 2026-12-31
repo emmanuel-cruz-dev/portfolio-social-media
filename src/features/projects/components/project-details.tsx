@@ -41,7 +41,7 @@ export function ProjectDetails({ project }: { project: Project }) {
   const mainImage = project.images[0];
   const sideImages = project.images.slice(1, 4);
   const hasSide = sideImages.length > 0;
-  const hasLinks = Boolean(project.demo_url || project.github_url);
+  const hasLinks = Boolean(project.demo_url);
 
   return (
     <article className="max-w-6xl mx-auto py-10 md:py-14 px-4 xl:px-0">
