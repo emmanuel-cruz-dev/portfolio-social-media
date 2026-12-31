@@ -71,7 +71,6 @@ export function ExperienceCard({ item }: { item: Experience }) {
       <ContentCardFooter>
         <CardLinks
           demoUrl={item.demo_url}
-          githubLabel={t("experienceCard.github")}
           demoLabel={t("experienceCard.demo")}
         />
         <span className="inline-flex items-center gap-1 text-sm font-medium text-muted-foreground transition-colors group-hover:text-foreground">

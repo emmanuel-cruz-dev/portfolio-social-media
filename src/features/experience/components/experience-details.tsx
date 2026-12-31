@@ -38,9 +38,7 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
     ? formatMonthYear(new Date(experience.end_date), locale)
     : t("details.present");
 
-  const hasLinks = Boolean(
-    experience.company_url || experience.demo_url || experience.github_url
-  );
+  const hasLinks = Boolean(experience.company_url || experience.demo_url);
 
   const detailSections = [
     {
