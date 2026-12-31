@@ -3,7 +3,6 @@ export * from "./back-button";
 export * from "./card-links";
 export * from "./card-skeleton";
 export * from "./content-card";
-export * from "./cta-section";
 export * from "./details-list";
 export * from "./enum-badges";
 export * from "./faqs";

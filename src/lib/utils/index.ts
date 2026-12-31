@@ -1,4 +1,3 @@
-export * from "./contact.utils";
 export * from "./date.utils";
 export * from "./icon.utils";
 export * from "./metadata.utils";
