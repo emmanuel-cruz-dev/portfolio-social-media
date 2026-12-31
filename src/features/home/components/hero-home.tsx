@@ -47,14 +47,14 @@ export function HeroHome({ iconCloud }: { iconCloud: React.ReactNode }) {
                 asChild
                 className="btn-brand-cta h-12 w-full xs:w-fit xs:px-12 xl:px-16"
               >
-                <Link href="/contact">{t("actionLabelPrimary")}</Link>
+                <Link href="/experience">{t("actionLabelPrimary")}</Link>
               </Button>
               <Button
                 asChild
                 variant={"outline"}
                 className="cursor-pointer shadow-sm px-12! xl:px-16! h-12 font-bold"
               >
-                <Link href="/experience">{t("actionLabelSecondary")}</Link>
+                <Link href="/projects">{t("actionLabelSecondary")}</Link>
               </Button>
             </div>
           </motion.div>
