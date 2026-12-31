@@ -38,7 +38,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/50 bg-background/80 backdrop-blur-md supports-backdrop-filter:bg-background/60">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
+      <div className="relative mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
         <Link
           href="/"
           className="flex items-center gap-2 text-sm font-semibold tracking-tight transition-opacity hover:opacity-80"
@@ -64,7 +64,7 @@ export function Navbar() {
           <span className="hidden sm:inline">Emmanuel Cruz</span>
         </Link>
 
-        <NavigationMenu className="hidden md:flex">
+        <NavigationMenu className="absolute left-1/2 hidden -translate-x-1/2 md:flex">
           <NavigationMenuList>
             {NAV_LINKS.map(({ label, href }) => (
               <NavigationMenuItem key={href}>
