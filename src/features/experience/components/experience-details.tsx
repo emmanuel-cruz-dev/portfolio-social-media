@@ -6,7 +6,6 @@ import {
   Building2,
   Calendar,
   ClipboardList,
-  ExternalLink,
   LinkIcon,
   ListChecks,
   Globe,
@@ -149,8 +148,7 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
                         {experience.company_url && (
                           <Button
                             asChild
-                            variant="outline"
-                            className="h-10 w-full gap-2"
+                            className="btn-brand-cta h-10 w-full gap-2"
                           >
                             <a
                               href={experience.company_url}
@@ -159,22 +157,6 @@ export function ExperienceDetails({ experience }: { experience: Experience }) {
                             >
                               <Globe className="h-4 w-4" />
                               {t("details.viewCompany")}
-                            </a>
-                          </Button>
-                        )}
-                        {experience.demo_url && (
-                          <Button
-                            asChild
-                            variant="outline"
-                            className="h-10 w-full gap-2"
-                          >
-                            <a
-                              href={experience.demo_url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              <ExternalLink className="h-4 w-4" />
-                              {t("details.liveDemo")}
                             </a>
                           </Button>
                         )}
