@@ -1,29 +1,14 @@
 import { ExternalLink } from "lucide-react";
 
-import {
-  GithubIcon,
-  Tooltip,
-  TooltipContent,
-  TooltipTrigger,
-} from "@/components";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components";
 
 type Props = {
-  githubUrl?: string | null;
   demoUrl?: string | null;
-  githubLabel: string;
   demoLabel: string;
 };
 
-export function CardLinks({
-  githubUrl,
-  demoUrl,
-  githubLabel,
-  demoLabel,
-}: Props) {
-  const links = [
-    { href: githubUrl, label: githubLabel, Icon: GithubIcon },
-    { href: demoUrl, label: demoLabel, Icon: ExternalLink },
-  ];
+export function CardLinks({ demoUrl, demoLabel }: Props) {
+  const links = [{ href: demoUrl, label: demoLabel, Icon: ExternalLink }];
 
   return (
     <div className="relative z-10 flex gap-3">
