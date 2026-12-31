@@ -14,7 +14,7 @@ import {
   Puzzle,
 } from "lucide-react";
 
-import { Badge, Button, MagicCard, Separator, GithubIcon } from "@/components";
+import { Badge, Button, MagicCard, Separator } from "@/components";
 import {
   StatusBadge,
   TypeBadge,
@@ -168,22 +168,6 @@ export function ProjectDetails({ project }: { project: Project }) {
                       </h3>
 
                       <div className="flex flex-col gap-3">
-                        {project.github_url && (
-                          <Button
-                            asChild
-                            variant="outline"
-                            className="h-10 w-full gap-2"
-                          >
-                            <a
-                              href={project.github_url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                            >
-                              <GithubIcon className="h-4 w-4" />
-                              {t("details.sourceCode")}
-                            </a>
-                          </Button>
-                        )}
                         {project.demo_url && (
                           <Button
                             asChild
