@@ -67,7 +67,7 @@ src/
 │   ├── icons/                 # Iconos custom
 │   └── ui/                    # Componentes base shadcn/ui y Magic UI
 ├── config/
-│   └── routes.ts              # Definición de rutas públicas, de auth y protegidas
+│   └── routes.ts              # Definición de rutas públicas
 ├── features/                  # Arquitectura orientada a funcionalidades
 │   ├── education/
 │   ├── experience/
