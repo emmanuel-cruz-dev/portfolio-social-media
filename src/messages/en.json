@@ -66,7 +66,6 @@
       "description": "Projects in which I explore technologies, solve challenges, and build web applications by integrating interfaces, business logic, and databases."
     },
     "card": {
-      "github": "View source code",
       "demo": "View live demo",
       "viewDetails": "View details"
     },
@@ -158,7 +157,6 @@
       "present": "Present",
       "technologies": "Technologies",
       "viewCompany": "View company",
-      "github": "View source code",
       "demo": "View live demo",
       "viewDetails": "View details"
     },
