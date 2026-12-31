@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 
-import { FeaturedSectionSkeleton, CtaSection, StatsSection } from "@/shared";
+import { FeaturedSectionSkeleton, StatsSection } from "@/shared";
 import { HeroHome } from "./hero-home";
 import { FeaturedEducation } from "./featured-education";
 import { FeaturedExperience } from "./featured-experience";
@@ -25,7 +25,6 @@ export async function HomeContent() {
         <FeaturedProjects />
       </Suspense>
       <SkillsSection />
-      <CtaSection className="section-gradient-b" />
     </>
   );
 }
