@@ -1,4 +1,4 @@
-# Portfolio — Emmanuel Cruz (Full Stack Developer)
+# Portfolio — Emmanuel Cruz
 
 Portfolio personal desarrollado como aplicación full stack con **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS v4** y **Supabase** (**PostgreSQL**). Incluye soporte bilingüe (**español / inglés**) mediante **next-intl**.
 
@@ -8,34 +8,46 @@ Portfolio personal desarrollado como aplicación full stack con **Next.js 16 (Ap
 
 ---
 
-## Captura del proyecto
+## 📸 Captura del proyecto
 
 ![Vista previa del portfolio de Emmanuel Cruz](https://emmanuel-cruz.vercel.app/images/preview.webp)
 
 ---
 
-## 📌 Estado actual del proyecto
+## ✨ Funcionalidades
 
-### ✅ Completado (Parte pública)
+La aplicación cuenta con las siguientes secciones y características:
 
-Toda la experiencia pública del portfolio se encuentra implementada y en producción:
+### 🏠 Inicio
 
-- **Inicio:**
-  - Hero con presentación personal y nube interactiva de tecnologías.
-  - Sección de estadísticas y sección **Sobre mí**.
-  - Secciones destacadas de **Educación**, **Experiencia** y **Proyectos**.
-  - Sección de **Skills / Tecnologías** categorizadas.
-- **Proyectos:**
-  - Listado paginado con búsqueda y filtros por tipo, área y destacados.
-  - Páginas de detalle con descripción, desafíos, highlights, tecnologías y enlaces.
-- **Experiencia:**
-  - Listado paginado con búsqueda y filtros por tipo, área y destacados.
-  - Páginas de detalle con información del rol, empresa, tecnologías y enlaces relacionados.
-- **Educación:**
-  - Listado paginado con búsqueda y filtros por tipo, área y destacados.
-- **Internacionalización y UI:**
-  - Selector de idioma y traducción tanto de la interfaz como de campos JSON localizados en la base de datos.
-  - Selector de tema claro/oscuro, barra de progreso de scroll, botón de volver arriba y animaciones.
+- Hero con presentación personal y nube interactiva de tecnologías.
+- Sección de estadísticas y sección **Sobre mí**.
+- Secciones destacadas de **Educación**, **Experiencia** y **Proyectos**.
+- Sección de **Skills / Tecnologías** categorizadas.
+
+### 💻 Proyectos
+
+- Listado paginado con búsqueda y filtros por tipo, área y destacados.
+- Páginas de detalle con descripción, desafíos, highlights, tecnologías y enlaces.
+
+### 💼 Experiencia
+
+- Listado paginado con búsqueda y filtros por tipo, área y destacados.
+- Páginas de detalle con información del rol, empresa, tecnologías y enlaces relacionados.
+
+### 🎓 Educación
+
+- Listado paginado con búsqueda y filtros por tipo, área y destacados.
+
+### 🌍 Internacionalización y experiencia de usuario
+
+- Soporte bilingüe (español / inglés).
+- Selector de idioma.
+- Traducción de la interfaz y de los campos localizados almacenados en la base de datos.
+- Selector de tema claro / oscuro.
+- Barra de progreso de scroll.
+- Botón para volver al inicio.
+- Animaciones y componentes interactivos.
 
 ---
 
